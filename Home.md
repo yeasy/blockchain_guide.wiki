@@ -1,1 +1,3 @@
-Welcome to the blockchain_guide wiki!
+* [《区块链原理、设计与应用》初版勘误表](https://github.com/yeasy/blockchain_guide/wiki/%E3%80%8A%E5%8C%BA%E5%9D%97%E9%93%BE%E5%8E%9F%E7%90%86%E3%80%81%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BA%94%E7%94%A8%E3%80%8B%E5%8B%98%E8%AF%AF%E8%A1%A8)
+* [推荐书单](https://github.com/yeasy/blockchain_guide/wiki/%E6%8E%A8%E8%8D%90%E4%B9%A6%E5%8D%95)
+* [推荐课程](https://github.com/yeasy/blockchain_guide/wiki/%E6%8E%A8%E8%8D%90%E8%AF%BE%E7%A8%8B)
